@@ -41,18 +41,18 @@ modules:
       - type: extra-data
         only-arches:
           - x86_64
-        url: https://web9001.nomachine.com/download/10.2/Linux/nomachine-player_10.2.3_1_x86_64.tar.gz
-        sha256: 24e83dec495c6cb33ab9ce83080c1f1a7a32b6c12063f05216699d204e280b5a
+        url: https://web9001.nomachine.com/download/10.3/Linux/nomachine-player_10.3.10_1_x86_64.tar.gz
+        sha256: ffe85222121086bbb983d3ed9d371c7e402f377d91f2a3899294bda2565c9931
         filename: nomachine-player.tar.gz
-        size: 63581338
+        size: 63621492
 
       - type: extra-data
         only-arches:
           - aarch64
-        url: https://web9001.nomachine.com/download/10.2/Arm/nomachine-player_10.2.3_1_aarch64.tar.gz
-        sha256: 67e5e3038567c975d0e370624f4452cef2cf98cdb62936c740d6fe92a987fbe3
+        url: https://web9001.nomachine.com/download/10.3/Arm/nomachine-player_10.3.10_1_aarch64.tar.gz
+        sha256: 5136dab5ced2b5bf80e8528ffd140e72af13098f7996d29ebd9c23f8de8121ec
         filename: nomachine-player.tar.gz
-        size: 64496877
+        size: 64527625
 
       - type: file
         path: data/com.nomachine.nxplayer.png

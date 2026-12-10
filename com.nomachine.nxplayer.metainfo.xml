@@ -3,7 +3,7 @@
   <id>com.nomachine.nxplayer</id>
 
   <metadata_license>CC0-1.0</metadata_license>
-  <project_license>LicenseRef-proprietary</project_license>
+  <project_license>LicenseRef-proprietary=https://www.nomachine.com/licensing/nomachine-end-user-license-agreement</project_license>
 
   <name>NoMachine Player</name>
   <summary>Everything you need to connect to your machines</summary>
@@ -39,7 +39,7 @@
   </categories>
 
   <releases>
-    <release version="10.2.3_1" date="2026-10-06"/>
+    <release version="10.3.10_1" date="2026-12-09"/>
   </releases>
 
 
